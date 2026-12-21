@@ -17,6 +17,7 @@ function App() {
         </a>
       </div>
       <h1>CLOUD COMPUTING PROJECT</h1>
+      <h2> CI/CD Automated pipeline</h2>
        <h2> Sukaina SHoaib</h2>
        <p>23FA-049-SE</p>
       <div className="card">
