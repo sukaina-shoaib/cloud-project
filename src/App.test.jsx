@@ -6,7 +6,7 @@ afterEach(cleanup)
 
 test('Displays project heading', () => {
   render(<App />)
-  expect(screen.getByText('CLOUD COMPUTING PROJECT')).toBeTruthy()
+  expect(screen.getByText(Wrong Heading')).toBeTruthy()
 })
 
 test('Displays roll number', () => {
